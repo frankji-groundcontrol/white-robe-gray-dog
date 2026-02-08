@@ -50,6 +50,7 @@
 ## 历史背景 `history/`
 
 - [关键事件时间线](history/timeline.md) — 165年花岳出生 → 296年齐万年起义
+- [263年·绵竹之战·人物全览](history/mianzhu-263.md) — 蜀魏双方所有将领官职、生平、结局
 - [蜀汉遗民处境](history/shu-han-remnants.md) — 强制迁徙、沦为厮剧、诸葛氏衰落
 - [西晋流民背景](history/refugees.md) — 30万户流民，郑仪出身背景
 
