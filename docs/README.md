@@ -5,6 +5,18 @@
 
 ---
 
+## 目录
+
+- [宇宙观 `cosmology/`](#宇宙观-cosmology)
+- [势力与门派 `factions/`](#势力与门派-factions)
+- [人物 `characters/`](#人物-characters)
+- [设定与谱系 `lore/`](#设定与谱系-lore)
+- [历史背景 `history/`](#历史背景-history)
+- [叙事设计 `narrative/`](#叙事设计-narrative)
+- [待确认问题](#待确认问题)
+
+---
+
 ## 宇宙观 `cosmology/`
 
 - [存在与维度](cosmology/dimensions.md) — 炁、人仙同源、修行本质
